@@ -2,9 +2,9 @@
 
 ---
 
-**Execution #1856**
+**Execution #1857**
 
-**Last run:** 2026-12-01 19:52:31 UTC
+**Last run:** 2026-12-02 15:55:03 UTC
 
 **Total matched tenders:** 1
 
@@ -18,7 +18,7 @@
 
 **Category:** Medical Equipment
 
-**Tender Code:** ET-MOH-537673-GO-RFB
+**Tender Code:** EPSS-MED-2026-776
 
 **Status:** Active
 
@@ -26,7 +26,7 @@
 
 **Matched Keywords:** medical equipment, hospital equipment, medical, hospital
 
-**Link:** [https://epss.gov.et/epss/tenders/14](https://epss.gov.et/epss/tenders/14)
+**Link:** [https://epss.gov.et/epss/tenders/16](https://epss.gov.et/epss/tenders/16)
 
 ---
 
