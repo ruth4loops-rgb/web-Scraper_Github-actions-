@@ -2,9 +2,9 @@
 
 ---
 
-**Execution #1872**
+**Execution #1873**
 
-**Last run:** 2026-12-09 01:14:33 UTC
+**Last run:** 2026-12-09 12:55:26 UTC
 
 **Total matched tenders:** 1
 
@@ -12,9 +12,9 @@
 
 ## EGP Portal Summary
 
-- **Active tenders:** 1011
-- **Published today:** 8
-- **Closing today:** 285
+- **Active tenders:** 1038
+- **Published today:** 132
+- **Closing today:** 267
 - **Portal:** [production.egp.gov.et](https://production.egp.gov.et/egp/home) *(login required for full listings)*
 
 ---
@@ -27,11 +27,11 @@
 
 **Category:** Medical Equipment
 
-**Tender Code:** EPSS-MED-2026-776
+**Tender Code:** ET-MOH-535673-GO-RFB
 
 **Status:** Active
 
-**Closing Date:** Dec 10, 2026
+**Closing Date:** Dec 31, 2026
 
 **Matched Keywords:** medical equipment, hospital equipment, medical, hospital
 
