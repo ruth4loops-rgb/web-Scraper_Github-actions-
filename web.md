@@ -2,9 +2,9 @@
 
 ---
 
-**Execution #1876**
+**Execution #1877**
 
-**Last run:** 2026-12-11 09:50:44 UTC
+**Last run:** 2026-12-12 02:58:32 UTC
 
 **Total matched tenders:** 2
 
@@ -12,28 +12,28 @@
 
 ## EGP Portal Summary
 
-- **Active tenders:** 948
-- **Published today:** 48
-- **Closing today:** 273
+- **Active tenders:** 1022
+- **Published today:** 3
+- **Closing today:** 0
 - **Portal:** [production.egp.gov.et](https://production.egp.gov.et/egp/home) *(login required for full listings)*
 
 ---
 
-## Procurement of Medical Device 2019
+## Procurement of Medical Equipment 2019
 
 **Source:** epss.gov.et
 
 **Company:** Ethiopian Pharmaceuticals Supply Service (EPSS)
 
-**Category:** Pharmaceuticals
+**Category:** Medical Equipment
 
-**Tender Code:** EPSS-PHA-2026-383
+**Tender Code:** EPSA-NCB-G-0080-2019-BID-Open
 
 **Status:** Active
 
 **Closing Date:** Dec 21, 2026
 
-**Matched Keywords:** medical
+**Matched Keywords:** medical equipment, medical
 
 **Link:** [https://epss.gov.et/epss/tenders/17](https://epss.gov.et/epss/tenders/17)
 
