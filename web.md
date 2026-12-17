@@ -2,60 +2,21 @@
 
 ---
 
-**Execution #1886**
+**Execution #1887**
 
-**Last run:** 2026-12-17 02:44:40 UTC
+**Last run:** 2026-12-17 08:56:17 UTC
 
-**Total matched tenders:** 2
+**Total matched tenders:** 0
 
 ---
 
 ## EGP Portal Summary
 
-- **Active tenders:** 959
-- **Published today:** 4
-- **Closing today:** 302
+- **Active tenders:** 914
+- **Published today:** 47
+- **Closing today:** 287
 - **Portal:** [production.egp.gov.et](https://production.egp.gov.et/egp/home) *(login required for full listings)*
 
 ---
 
-## Procurement of Medical Equipment 2019
-
-**Source:** epss.gov.et
-
-**Company:** Ethiopian Pharmaceuticals Supply Service (EPSS)
-
-**Category:** Medical Equipment
-
-**Tender Code:** EPSA-NCB-G-0080-2019-BID-Open
-
-**Status:** Active
-
-**Closing Date:** Dec 21, 2026
-
-**Matched Keywords:** medical equipment, medical
-
-**Link:** [https://epss.gov.et/epss/tenders/17](https://epss.gov.et/epss/tenders/17)
-
----
-
-## Procurement of Vital Sign Monitoring, Oxygen Delivery, Diagnostic and Hospital Equipment’s.
-
-**Source:** epss.gov.et
-
-**Company:** Ethiopian Pharmaceuticals Supply Service (EPSS)
-
-**Category:** Medical Equipment
-
-**Tender Code:** ET-MOH-535673-GO-RFB
-
-**Status:** Active
-
-**Closing Date:** Dec 31, 2026
-
-**Matched Keywords:** medical equipment, hospital equipment, medical, hospital
-
-**Link:** [https://epss.gov.et/epss/tenders/16](https://epss.gov.et/epss/tenders/16)
-
----
-
+No medical equipment tenders found.
