@@ -2,9 +2,9 @@
 
 ---
 
-**Execution #1920**
+**Execution #1921**
 
-**Last run:** 2026-12-24 14:48:26 UTC
+**Last run:** 2026-12-24 20:19:38 UTC
 
 **Total matched tenders:** 1
 
@@ -12,8 +12,8 @@
 
 ## EGP Portal Summary
 
-- **Active tenders:** 912
-- **Published today:** 131
+- **Active tenders:** 905
+- **Published today:** 135
 - **Closing today:** 259
 - **Portal:** [production.egp.gov.et](https://production.egp.gov.et/egp/home) *(login required for full listings)*
 
