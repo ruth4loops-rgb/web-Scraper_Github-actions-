@@ -2,40 +2,21 @@
 
 ---
 
-**Execution #1945**
+**Execution #1946**
 
-**Last run:** 2026-12-30 21:14:01 UTC
+**Last run:** 2026-12-31 01:45:55 UTC
 
-**Total matched tenders:** 1
+**Total matched tenders:** 0
 
 ---
 
 ## EGP Portal Summary
 
-- **Active tenders:** 672
-- **Published today:** 92
-- **Closing today:** 146
+- **Active tenders:** 673
+- **Published today:** 2
+- **Closing today:** 205
 - **Portal:** [production.egp.gov.et](https://production.egp.gov.et/egp/home) *(login required for full listings)*
 
 ---
 
-## Procurement of Vital Sign Monitoring, Oxygen Delivery, Diagnostic and Hospital Equipment’s.
-
-**Source:** epss.gov.et
-
-**Company:** Ethiopian Pharmaceuticals Supply Service (EPSS)
-
-**Category:** Medical Equipment
-
-**Tender Code:** ET-MOH-535673-GO-RFB
-
-**Status:** Active
-
-**Closing Date:** Dec 31, 2026
-
-**Matched Keywords:** medical equipment, hospital equipment, medical, hospital
-
-**Link:** [https://epss.gov.et/epss/tenders/16](https://epss.gov.et/epss/tenders/16)
-
----
-
+No medical equipment tenders found.
